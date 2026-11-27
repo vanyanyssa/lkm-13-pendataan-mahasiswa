@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "582916149676",
+    "project_id": "lkm-pendataan-mahasiswa-a6980",
+    "storage_bucket": "lkm-pendataan-mahasiswa-a6980.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:582916149676:android:12b3e16441269f20bfea09",
+        "android_client_info": {
+          "package_name": "com.example.lkm_pendataan_mahasiswa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKDJMk98discENYl_JmH2rzYmzJ4lPsi0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
